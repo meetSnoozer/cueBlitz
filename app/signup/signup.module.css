@@ -1,0 +1,97 @@
+/* Extras for the sign up page. Layout and form styles come from ../login/login.module.css */
+
+/* ---------- Brand side ---------- */
+
+.benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.benefits li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.02rem;
+}
+
+.tick {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--good) 18%, transparent);
+  color: var(--good);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.success {
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--good) 55%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--good) 12%, transparent);
+  color: var(--good);
+  font-size: 0.92rem;
+}
+
+/* ---------- Password strength ---------- */
+
+.strength {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.segments {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.seg {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--line);
+  transition: background 0.2s ease;
+}
+
+.level1 {
+  background: #ff6b6b;
+}
+
+.level2 {
+  background: var(--warn);
+}
+
+.level3 {
+  background: var(--good);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* ---------- Terms links ---------- */
+
+.link {
+  color: var(--accent);
+}
+
+.link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seg {
+    transition: none;
+  }
+}
